@@ -1,0 +1,10 @@
+{
+  "name": "Remix Ava: Persian AI Audiobook Studio",
+  "description": "A premium Persian AI audiobook platform for high-quality text-to-speech generation, MP3 downloads, and personal project management.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
